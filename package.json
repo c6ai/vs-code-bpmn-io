@@ -81,7 +81,7 @@
     "glob": "^10.3.10",
     "mocha": "^10.3.0",
     "npm-run-all2": "^6.0.0",
-    "rollup": "^4.12.0",
+    "rollup": "^4.59.0",
     "rollup-plugin-css-only": "^4.5.2",
     "shelljs": "^0.8.5",
     "shx": "^0.3.4",
